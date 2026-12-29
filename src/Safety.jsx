@@ -11,7 +11,7 @@ import Careers from "./Careers";
 import Press from "./Press";
 import Blog from "./Blog";
 import About from "./About";
-import Navbar from './navbar'
+import Navbar from './Navbar'
 import { Link } from 'react-router-dom'
 
 
